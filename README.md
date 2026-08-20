@@ -31,3 +31,7 @@ This is POC; the website has to be as simple as possible.
 
 For classifier and algorithm; the classifier is a multiclass classifier. Do not know if SVM or NN is the best choice here. Maybe something else. LLM is also a valid choice but might be costly, but also easy to implement I guess. Not necessarily fast.
 Recommender system - no idea, not done that previously
+
+## Sources
+
+`ssrn_id2013137_code502159.pdf` - paper that outlines how viral the content is wrt emotion that it evokes
